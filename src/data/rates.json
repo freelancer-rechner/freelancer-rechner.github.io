@@ -1,0 +1,131 @@
+{
+  "stand": "2026-12-26",
+  "standLabel": "26.12.2026",
+  "disclaimerYearNote2027": "Einkommensteuertarif: Der Tarif 2026 gilt ab Januar 2027 vorerst weiter, weil die Steuerreform 2027 noch nicht beschlossen ist.",
+  "incomeTax": {
+    "source": "https://www.gesetze-im-internet.de/estg/__32a.html",
+    "note": "Tarif ab dem Veranlagungszeitraum 2026. Für 2026 und 2027 denselben Tarif verwenden, solange die Reform 2027 nicht beschlossen ist.",
+    "grundfreibetrag": 12348,
+    "zone1Max": 17799,
+    "zone2Max": 69878,
+    "zone3Max": 277825,
+    "zone1": { "a": 914.51, "b": 1400, "offset": 12348 },
+    "zone2": { "a": 173.1, "b": 2397, "c": 1034.87, "offset": 17799 },
+    "zone3": { "rate": 0.42, "subtract": 11135.63 },
+    "zone4": { "rate": 0.45, "subtract": 19470.38 }
+  },
+  "soli": {
+    "source": "https://www.gesetze-im-internet.de/solzg_1995/__4.html",
+    "rate": 0.055,
+    "milderungRate": 0.119,
+    "freigrenzeSingle": 20350,
+    "freigrenzeJoint": 40700,
+    "note": "2026 und 2027 unverändert."
+  },
+  "kirchensteuer": {
+    "none": 0,
+    "bwBy": 0.08,
+    "other": 0.09
+  },
+  "kleinunternehmer": {
+    "source": "https://www.gesetze-im-internet.de/ustg_1980/__19.html",
+    "vorjahrMax": 25000,
+    "laufendMax": 100000,
+    "warnRatio": 0.8,
+    "verzichtJahre": 5
+  },
+  "sonderausgabenPauschbetrag": {
+    "single": 36,
+    "joint": 72
+  },
+  "gewerbesteuer": {
+    "source": "https://www.gesetze-im-internet.de/gewstg/__11.html",
+    "freibetrag": 24500,
+    "messzahl": 0.035,
+    "ertragSchritt": 100,
+    "anrechnungFaktor": 4,
+    "defaultHebesatzPercent": 400
+  },
+  "umsatzsteuer": {
+    "standard": 0.19,
+    "reduced": 0.07
+  },
+  "defaults": {
+    "year": 2027,
+    "wunschNettoMonat": 3000,
+    "stundensatzNetto": 80,
+    "arbeitswochen": 52,
+    "urlaubswochen": 6,
+    "ausfallwochen": 2,
+    "wochenstunden": 40,
+    "anteilAbrechenbarPercent": 60,
+    "betriebsausgaben": 6000,
+    "stundenProTag": 8,
+    "hebesatzPercent": 400,
+    "zusatzbeitragPercent": 2.9,
+    "ustSatz": 0.19
+  },
+  "reverseSearch": {
+    "umsatzMin": 0,
+    "umsatzMax": 2000000,
+    "iterations": 80
+  },
+  "years": {
+    "2026": {
+      "bbgKvMonat": 5812.5,
+      "bbgKvJahr": 69750,
+      "bbgRvMonat": 8450,
+      "bbgRvJahr": 101400,
+      "bezugsgroesseMonat": 3955,
+      "gkvMindestMonat": 1318.33,
+      "kvAllgemein": 0.146,
+      "kvErmaessigt": 0.14,
+      "zusatzbeitragDurchschnitt": 0.029,
+      "pvSatz": 0.036,
+      "pvKinderlosenzuschlag": 0.006,
+      "pvAbschlagJeKind": 0.0025,
+      "rvSatz": 0.186,
+      "rvRegelbeitragMonat": 735.63,
+      "kuenstlersozialabgabe": 0.049
+    },
+    "2027": {
+      "bbgKvMonat": 6375,
+      "bbgKvJahr": 76500,
+      "bbgRvMonat": 8850,
+      "bbgRvJahr": 106200,
+      "bezugsgroesseMonat": 4130,
+      "gkvMindestMonat": 1376.67,
+      "kvAllgemein": 0.146,
+      "kvErmaessigt": 0.14,
+      "zusatzbeitragDurchschnitt": 0.029,
+      "pvSatz": 0.036,
+      "pvKinderlosenzuschlag": 0.009,
+      "pvAbschlagJeKind": 0.0025,
+      "rvSatz": 0.186,
+      "rvRegelbeitragMonat": 768.18,
+      "kuenstlersozialabgabe": 0.05
+    }
+  },
+  "sources": [
+    {
+      "label": "§ 32a EStG – Einkommensteuertarif",
+      "url": "https://www.gesetze-im-internet.de/estg/__32a.html"
+    },
+    {
+      "label": "§ 4 SolzG – Solidaritätszuschlag",
+      "url": "https://www.gesetze-im-internet.de/solzg_1995/__4.html"
+    },
+    {
+      "label": "§ 19 UStG – Kleinunternehmer",
+      "url": "https://www.gesetze-im-internet.de/ustg_1980/__19.html"
+    },
+    {
+      "label": "§ 11 GewStG – Gewerbesteuer",
+      "url": "https://www.gesetze-im-internet.de/gewstg/__11.html"
+    },
+    {
+      "label": "SV-Rechengrößen 2027 (TK, 18.12.2026)",
+      "url": "https://www.tk.de/"
+    }
+  ]
+}

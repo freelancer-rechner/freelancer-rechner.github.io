@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://freelancer-rechner.github.io/sitemap.xml

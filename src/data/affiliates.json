@@ -1,0 +1,72 @@
+{
+  "disclosure": "Hinweis: Einige Links sind Affiliate-Links (Werbung). Wenn du darüber ein Produkt abschließt, erhalten wir eine Provision – für dich entstehen keine Mehrkosten.",
+  "disclosureShort": "Anzeige / Affiliate-Hinweis",
+  "footer": "Diese Website enthält Affiliate-Links, gekennzeichnet mit *. Als Affiliate verdienen wir an qualifizierten Verkäufen.",
+  "providers": [
+    {
+      "id": "lexware",
+      "name": "Lexware Office",
+      "category": "buchhaltung",
+      "placement": "result",
+      "position": 1,
+      "blurb": "Buchhaltung, EÜR und E-Rechnung in einem Tool – passend, wenn du Rücklagen und Belege im Blick behalten willst.",
+      "button": "Ansehen *",
+      "url": "https://www.awin1.com/awclick.php?gid=508718&mid=13787&awinaffid=3201247&linkid=3827001&clickref=",
+      "verifiedProgramUrl": "https://www.lexware.de/affiliate/",
+      "network": "Awin",
+      "programId": "13787"
+    },
+    {
+      "id": "sevdesk",
+      "name": "sevdesk",
+      "category": "buchhaltung",
+      "placement": "result",
+      "position": 2,
+      "blurb": "Rechnungen und Buchhaltung für Selbstständige, mit Fokus auf einfache Belegerfassung.",
+      "button": "Ansehen *",
+      "url": "https://sevdesk.de/",
+      "verifiedProgramUrl": "https://sevdesk.de/affiliate-partner-werden/",
+      "network": "Awin",
+      "programId": "15944"
+    },
+    {
+      "id": "fastbill",
+      "name": "FastBill",
+      "category": "buchhaltung",
+      "placement": "result",
+      "position": 3,
+      "blurb": "Schlanke Rechnungs- und Buchhaltungssoftware, oft gewählt von Solo-Selbstständigen.",
+      "button": "Ansehen *",
+      "url": "https://www.fastbill.com/",
+      "verifiedProgramUrl": "https://ui.awin.com/merchant-profile/20766",
+      "network": "Awin",
+      "programId": "20766"
+    },
+    {
+      "id": "holvi",
+      "name": "Holvi",
+      "category": "geschaeftskonto",
+      "placement": "reserve",
+      "position": 1,
+      "blurb": "Geschäftskonto mit Unterkonten, damit die monatliche Steuer- und SV-Rücklage getrennt bleibt.",
+      "button": "Ansehen *",
+      "url": "https://www.holvi.com/de/",
+      "verifiedProgramUrl": "https://www.holvi.com/de/affiliate/",
+      "network": "financeAds",
+      "programId": "holvi"
+    },
+    {
+      "id": "qonto",
+      "name": "Qonto",
+      "category": "geschaeftskonto",
+      "placement": "reserve",
+      "position": 2,
+      "blurb": "Geschäftskonto mit Team- und Ausgabenfunktionen, Alternative wenn du mehr als ein Solo-Konto brauchst.",
+      "button": "Ansehen *",
+      "url": "https://qonto.com/de",
+      "verifiedProgramUrl": "https://qonto.com/de/affiliate",
+      "network": "Qonto",
+      "programId": "qonto"
+    }
+  ]
+}
