@@ -1,5 +1,7 @@
 # Freelancer-Rechner 2027
 
+Live: https://freelancer-rechner.github.io/
+
 Deutscher Rechner für Stundensatz, Netto und Kleinunternehmer-Check. Die Berechnung läuft vollständig im Browser.
 
 ## Entwicklung
