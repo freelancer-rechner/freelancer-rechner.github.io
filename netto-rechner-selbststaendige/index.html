@@ -4,11 +4,8 @@
     <meta name="google-site-verification" content="BcVikTnRV4w9QplpKWFLDunkY5orfUlROKTrLyYwkoc" />
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Netto-Rechner für Selbstständige 2027 – Steuern, SV und Gewinn</title>
-    <meta
-      name="description"
-      content="Berechne als Selbstständiger dein Netto aus Stundensatz und Auslastung – mit Einkommensteuer nach § 32a EStG und Sozialversicherungswerten 2027."
-    />
+    <title>Netto-Rechner für Selbstständige 2027</title>
+    <meta name="description" content="Rechne aus einem bekannten Stundensatz dein Netto 2027: Umsatz, Gewinn, Krankenversicherung, Einkommensteuer und was monatlich übrig bleibt." />
     <link rel="canonical" href="https://freelancer-rechner.github.io/netto-rechner-selbststaendige/" />
     <meta name="robots" content="index,follow" />
     <meta property="og:url" content="https://freelancer-rechner.github.io/netto-rechner-selbststaendige/" />
@@ -19,12 +16,6 @@
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,560;9..144,650&family=Manrope:wght@400;500;600;700&display=swap"
-      rel="stylesheet"
-    />
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
@@ -119,11 +110,13 @@
           <span class="brand-mark">F</span>
           Freelancer-Rechner 2027
         </a>
-        <nav class="nav" aria-label="Hauptnavigation">
+                <nav class="nav" aria-label="Hauptnavigation">
           <a href="/freelancer-stundensatz-rechner/">Stundensatz</a>
           <a href="/netto-rechner-selbststaendige/">Netto</a>
           <a href="/tagessatz-rechner/">Tagessatz</a>
           <a href="/kleinunternehmer-grenze-rechner/">Kleinunternehmer</a>
+          <a href="/krankenversicherung-rechner-selbststaendige/">Krankenversicherung</a>
+          <a href="/e-rechnung-pflicht-check/">E-Rechnung</a>
         </nav>
       </div>
     </header>
@@ -132,10 +125,7 @@
       <section class="wrap hero">
         <p class="kicker">Deutschland · Werte 2026/2027</p>
         <h1>Netto-Rechner für Selbstständige 2027</h1>
-        <p class="lead">
-          Finde heraus, welchen Stundensatz du verlangen musst, was nach Einkommensteuer und
-          Sozialversicherung übrig bleibt und ob die Kleinunternehmergrenzen noch passen.
-        </p>
+        <p class="lead">Du kennst deinen Stundensatz schon. Der Rechner zeigt, welcher Umsatz daraus entsteht und welches Netto nach Sozialversicherung und Einkommensteuer bleibt.</p>
         <div class="trust-row">
           <span class="chip">Tarif nach § 32a EStG</span>
           <span class="chip">GKV/PKV und RV 2027</span>
@@ -349,50 +339,30 @@
         </div>
       </section>
 
-      <section class="wrap faq" id="faq">
-        <h2>Häufige Fragen</h2>
-        <details>
-          <summary>Wie berechne ich meinen Stundensatz als Freelancer?</summary>
-          <p>Nötiger Jahresumsatz (Wunsch-Netto + Steuern + Sozialversicherung + Betriebsausgaben) geteilt durch die abrechenbaren Stunden im Jahr.</p>
-        </details>
-        <details>
-          <summary>Wie viele Stunden kann ich im Jahr abrechnen?</summary>
-          <p>Beispiel: 44 Arbeitswochen · 40 Stunden · 60 % abrechenbar = 1.056 Stunden.</p>
-        </details>
-        <details>
-          <summary>Welcher Einkommensteuertarif gilt 2027?</summary>
-          <p>Mangels beschlossener Reform gilt ab Januar 2027 vorerst der Tarif 2026 mit Grundfreibetrag 12.348 €.</p>
-        </details>
-        <details>
-          <summary>Wie hoch ist die Kleinunternehmergrenze 2026/2027?</summary>
-          <p>25.000 € Umsatz im Vorjahr und 100.000 € im laufenden Jahr (§ 19 UStG).</p>
-        </details>
-        <details>
-          <summary>Wie viel Krankenversicherung zahlen Selbstständige 2027?</summary>
-          <p>Freiwillig GKV-Versicherte zahlen 14,6 % bzw. 14,0 % plus kassenindividuellen Zusatzbeitrag (Durchschnitt 2,9 %) auf mindestens 1.376,67 € im Monat, höchstens bis 6.375 € im Monat, plus Pflegeversicherung.</p>
-        </details>
-        <details>
-          <summary>Was ist der Unterschied zwischen Stundensatz und Tagessatz?</summary>
-          <p>Tagessatz = 8 × Stundensatz (Annahme, anpassbar).</p>
-        </details>
-        <details>
-          <summary>Muss ich als Freiberufler Gewerbesteuer zahlen?</summary>
-          <p>Freiberufler im Sinne des § 18 EStG nicht; Gewerbetreibende erst oberhalb von 24.500 € Gewerbeertrag.</p>
-        </details>
-        <details>
-          <summary>Ist das Ergebnis eine Steuerberatung?</summary>
-          <p>Nein, nur eine unverbindliche Schätzung.</p>
-        </details>
+      
+      <section class="wrap explain">
+        <h2>Unterschied zum Stundensatz-Rechner</h2>
+        <p>Hier ist der Satz die Eingabe, nicht das Ergebnis. Aus Stundensatz und abrechenbaren Stunden entsteht der Jahresumsatz. Davon gehen Betriebsausgaben ab. Auf den Gewinn kommen die hinterlegten Beiträge und der Einkommensteuertarif.</p>
+        <p>So siehst du, ob ein bereits angebotener Satz trägt, bevor du ihn in einem Angebot festschreibst. Für die Suche nach dem nötigen Mindestsatz ist der Stundensatz-Rechner die passende Seite.</p>
+        <h2>Rechenbeispiel mit den Voreinstellungen 2027</h2>
+        <p>80 € netto pro Stunde, 1.056 abrechenbare Stunden und 6.000 € Betriebsausgaben ergeben 84.480 € Umsatz und 78.480 € Gewinn. Nach GKV, Pflegeversicherung und Einkommensteuer bleiben in der Voreinstellung etwa 47.209 € netto im Jahr, rund 3.934 € im Monat.</p>
+        <p>Die Zahlen gelten für die Voreinstellung: ein Kind, Krankengeld, 2,9 % Zusatzbeitrag, keine Rentenversicherung, Einzelveranlagung, keine Kirchensteuer. Andere Angaben ändern das Netto.</p>
       </section>
 
+      <section class="wrap faq" id="faq">
+        <h2>Fragen zum Netto</h2>
+        <details><summary>Warum ist das Netto niedriger als der Gewinn?</summary><p>Vom Gewinn gehen Kranken- und Pflegeversicherung, gegebenenfalls Rente, Einkommensteuer, Soli und Kirchensteuer ab.</p></details>
+        <details><summary>Welcher Tarif gilt 2027?</summary><p>Vorerst der Tarif 2026 nach § 32a EStG, Grundfreibetrag 12.348 €, weil die Reform 2027 noch nicht beschlossen ist.</p></details>
+        <details><summary>Kann ich PKV oder KSK eintragen?</summary><p>Ja. Bei PKV und KSK trägst du den tatsächlichen Monatsbeitrag bzw. Eigenanteil ein. Der Rechner schätzt diese Beiträge nicht.</p></details>
+        <details><summary>Ist das Ergebnis verbindlich?</summary><p>Nein. Der Steuerbescheid und die Beitragsfestsetzung können abweichen. Keine Steuerberatung.</p></details>
+      </section>
       <section class="wrap sources">
         <h2>Quellen und Stand</h2>
-        <p>Stand der geprüften Werte: 26.12.2026. Der Rechner gilt für Deutschland; Österreich und die Schweiz sind nicht abgedeckt.</p>
+        <p>Stand der geprüften Werte: 30.12.2026. Der Rechner gilt für Deutschland. Keine Steuer- oder Rechtsberatung.</p>
         <ul>
           <li><a href="https://www.gesetze-im-internet.de/estg/__32a.html">§ 32a EStG – Einkommensteuertarif</a></li>
-          <li><a href="https://www.gesetze-im-internet.de/solzg_1995/__4.html">§ 4 SolzG – Solidaritätszuschlag</a></li>
           <li><a href="https://www.gesetze-im-internet.de/ustg_1980/__19.html">§ 19 UStG – Kleinunternehmerregelung</a></li>
-          <li><a href="https://www.gesetze-im-internet.de/gewstg/__11.html">§ 11 GewStG – Gewerbesteuer</a></li>
+          <li><a href="https://www.recht.bund.de/bgbl/1/2026/387/VO.html">Sozialversicherungsrechengrößen-Verordnung 2027</a></li>
         </ul>
       </section>
     </main>

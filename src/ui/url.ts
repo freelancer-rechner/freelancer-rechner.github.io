@@ -12,6 +12,35 @@ import type {
 } from "../calc/types";
 
 const MODES: Mode[] = ["stundensatz", "netto", "kleinunternehmer"];
+const STATE_KEYS = [
+  "modus",
+  "jahr",
+  "netto",
+  "satz",
+  "wochen",
+  "urlaub",
+  "ausfall",
+  "std",
+  "abr",
+  "kosten",
+  "tag",
+  "taetigkeit",
+  "hebesatz",
+  "kv",
+  "kg",
+  "zusatz",
+  "pkv",
+  "ksk",
+  "kinder",
+  "u23",
+  "rv",
+  "veranlagung",
+  "kist",
+  "ku",
+  "ust",
+  "vorjahr",
+  "laufend",
+];
 
 function num(params: URLSearchParams, key: string, fallback: number): number {
   const raw = params.get(key);
@@ -44,11 +73,26 @@ export function modeFromPath(pathname: string): Mode | null {
   return null;
 }
 
-export function readInputFromUrl(
-  search: string,
+function paramsFrom(raw: string): URLSearchParams {
+  const trimmed = raw.startsWith("#") || raw.startsWith("?") ? raw.slice(1) : raw;
+  return new URLSearchParams(trimmed);
+}
+
+export function hasStateParams(raw: string): boolean {
+  const params = paramsFrom(raw);
+  return STATE_KEYS.some((key) => params.has(key));
+}
+
+/** Prefer the fragment. Fall back to legacy query strings from old shared links. */
+export function stateParamsFromLocation(search: string, hash: string): URLSearchParams {
+  if (hasStateParams(hash)) return paramsFrom(hash);
+  return paramsFrom(search);
+}
+
+export function readInputFromParams(
+  params: URLSearchParams,
   fallbackMode: Mode,
 ): CalculatorInput {
-  const params = new URLSearchParams(search);
   const base = defaultInput(fallbackMode);
   const yearRaw = num(params, "jahr", base.year);
   const year: Year = yearRaw === 2026 ? 2026 : 2027;
@@ -91,6 +135,18 @@ export function readInputFromUrl(
   };
 }
 
+export function readInputFromUrl(search: string, fallbackMode: Mode): CalculatorInput {
+  return readInputFromParams(paramsFrom(search), fallbackMode);
+}
+
+export function readInputFromLocation(
+  search: string,
+  hash: string,
+  fallbackMode: Mode,
+): CalculatorInput {
+  return readInputFromParams(stateParamsFromLocation(search, hash), fallbackMode);
+}
+
 export function writeInputToUrl(input: CalculatorInput): string {
   const params = new URLSearchParams();
   params.set("modus", input.mode);
@@ -120,5 +176,12 @@ export function writeInputToUrl(input: CalculatorInput): string {
   params.set("ust", input.ustSatz === 0.07 ? "7" : "19");
   params.set("vorjahr", String(input.umsatzVorjahr));
   params.set("laufend", String(input.umsatzLaufend));
-  return `?${params.toString()}`;
+  return `#${params.toString()}`;
+}
+
+/** Old query links are rewritten to a fragment so later reloads do not resend inputs. */
+export function migratedLocation(pathname: string, search: string, hash: string): string | null {
+  if (!hasStateParams(search)) return null;
+  const params = hasStateParams(hash) ? paramsFrom(hash) : paramsFrom(search);
+  return `${pathname}#${params.toString()}`;
 }

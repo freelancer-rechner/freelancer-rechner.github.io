@@ -49,6 +49,8 @@ export default defineConfig({
         impressum: resolve(root, "impressum/index.html"),
         datenschutz: resolve(root, "datenschutz/index.html"),
         haftung: resolve(root, "haftungsausschluss/index.html"),
+        krankenversicherung: resolve(root, "krankenversicherung-rechner-selbststaendige/index.html"),
+        erechnung: resolve(root, "e-rechnung-pflicht-check/index.html"),
         notFound: resolve(root, "404.html"),
       },
     },

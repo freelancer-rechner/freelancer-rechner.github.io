@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="de">
+  <head>
+    <meta name="google-site-verification" content="BcVikTnRV4w9QplpKWFLDunkY5orfUlROKTrLyYwkoc" />
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>E-Rechnung-Pflicht-Check 2027/2028</title>
+    <meta
+      name="description"
+      content="Prüfe, ab wann du E-Rechnungen ausstellen musst: 800.000 € Vorjahresumsatz, Pflicht ab 2028, Kleinunternehmer, B2C, 250 € und ausländische Kunden. Empfang seit 2025."
+    />
+    <link rel="canonical" href="https://freelancer-rechner.github.io/e-rechnung-pflicht-check/" />
+    <meta name="robots" content="index,follow" />
+    <meta property="og:url" content="https://freelancer-rechner.github.io/e-rechnung-pflicht-check/" />
+    <meta property="og:title" content="E-Rechnung-Pflicht-Check 2027/2028" />
+    <meta property="og:image" content="/og.jpg" />
+    <meta property="og:image:type" content="image/jpeg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="wrap header-inner">
+        <a class="brand" href="/"><span class="brand-mark">F</span> Freelancer-Rechner 2027</a>
+        <nav class="nav" aria-label="Hauptnavigation">
+          <a href="/freelancer-stundensatz-rechner/">Stundensatz</a>
+          <a href="/netto-rechner-selbststaendige/">Netto</a>
+          <a href="/tagessatz-rechner/">Tagessatz</a>
+          <a href="/kleinunternehmer-grenze-rechner/">Kleinunternehmer</a>
+          <a href="/krankenversicherung-rechner-selbststaendige/">Krankenversicherung</a>
+          <a href="/e-rechnung-pflicht-check/">E-Rechnung</a>
+        </nav>
+      </div>
+    </header>
+    <main>
+      <section class="wrap hero">
+        <p class="kicker">Umsatzsteuer · Ausstellung und Empfang</p>
+        <h1>E-Rechnung-Pflicht-Check 2027/2028</h1>
+        <p class="lead">
+          Finde heraus, ab wann du für einen Umsatz eine E-Rechnung ausstellen musst.
+          Empfangen können musst du E-Rechnungen als inländisches Unternehmen schon seit dem 1. Januar 2025.
+        </p>
+      </section>
+      <section class="wrap">
+        <div class="layout">
+          <form class="card" novalidate>
+            <div class="field">
+              <label for="jahr">Jahr der Leistung</label>
+              <select id="jahr" data-er>
+                <option value="2027">2027</option>
+                <option value="2028">2028</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="vorjahr">Gesamtumsatz im Vorjahr (€)</label>
+              <input id="vorjahr" type="number" min="0" step="100" value="120000" data-er />
+              <p class="hint">Maßgeblich ist der Gesamtumsatz nach § 19 Abs. 2 UStG, nicht der Bruttoerlös.</p>
+            </div>
+            <div class="field">
+              <label for="empfaenger">Rechnungsempfänger</label>
+              <select id="empfaenger" data-er>
+                <option value="b2b-inland">Unternehmen in Deutschland</option>
+                <option value="b2c">Privatkunde (B2C)</option>
+                <option value="ausland">Kunde im Ausland</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="betrag">Rechnungsbetrag brutto (€)</label>
+              <input id="betrag" type="number" min="0" step="1" value="1190" data-er />
+            </div>
+            <label class="check field">
+              <input id="ku" type="checkbox" data-er />
+              Ich bin Kleinunternehmer nach § 19 UStG
+            </label>
+          </form>
+          <aside class="card result-card" aria-live="polite">
+            <div id="er-result"></div>
+          </aside>
+        </div>
+      </section>
+      <section class="wrap explain">
+        <h2>Welche Regeln der Check abbildet</h2>
+        <p>
+          Seit 2025 ist eine E-Rechnung ein strukturiertes elektronisches Format (§ 14 Abs. 1 UStG).
+          Ein PDF ohne strukturierte Daten ist eine sonstige Rechnung. Zwischen inländischen Unternehmen
+          wird die E-Rechnung schrittweise Pflicht. Maßgeblich ist das Jahr, in dem der Umsatz ausgeführt wird,
+          nicht das Rechnungsdatum.
+        </p>
+        <p>
+          Bis Ende 2026 durften alle noch sonstige Rechnungen ausstellen. Für Umsätze im Jahr 2027 gilt das
+          weiter, wenn der Vorjahresumsatz nicht mehr als 800.000 € betrug (§ 27 Abs. 38 Nr. 2 UStG).
+          Ab 2028 ist die Ausstellung zwischen inländischen Unternehmen grundsätzlich Pflicht.
+        </p>
+        <h2>Rechenbeispiel</h2>
+        <p>
+          Ein Freelancer mit 120.000 € Vorjahresumsatz stellt 2027 eine Rechnung über 1.190 € an ein
+          deutsches Unternehmen. Er muss E-Rechnungen empfangen können, darf für diesen Umsatz 2027 aber
+          noch eine Papierrechnung oder mit Zustimmung ein PDF verwenden. Dieselbe Rechnung im Jahr 2028
+          muss als E-Rechnung rausgehen.
+        </p>
+        <p>
+          Liegt der Vorjahresumsatz über 800.000 €, gilt die Ausstellungspflicht schon für Leistungen im Jahr 2027.
+          Kleinunternehmer, Privatkunden, ausländische Kunden ohne inländische Betriebsstätte und Rechnungen
+          bis 250 € brutto sind von der Ausstellungspflicht ausgenommen. Kleinunternehmer müssen trotzdem empfangen können.
+        </p>
+      </section>
+      <section class="wrap faq">
+        <h2>Häufige Fragen</h2>
+        <details>
+          <summary>Reicht ein PDF als E-Rechnung?</summary>
+          <p>Nein. Seit 2025 braucht die E-Rechnung ein strukturiertes Format, etwa XRechnung oder ZUGFeRD ab 2.0.1. Ein einfaches PDF ist eine sonstige Rechnung.</p>
+        </details>
+        <details>
+          <summary>Müssen Kleinunternehmer E-Rechnungen empfangen?</summary>
+          <p>Ja. Die Ausnahme in § 34a UStDV betrifft nur die Ausstellung. Für den Empfang reicht ein E-Mail-Postfach.</p>
+        </details>
+        <details>
+          <summary>Was gilt bei genau 800.000 € Vorjahresumsatz?</summary>
+          <p>Die Übergangsregel gilt, wenn der Gesamtumsatz im Vorjahr nicht mehr als 800.000 € betragen hat. Genau 800.000 € liegen noch darunter.</p>
+        </details>
+        <details>
+          <summary>Ist das eine Steuerberatung?</summary>
+          <p>Nein. Der Check ist eine unverbindliche Einordnung. Im Einzelfall entscheidet das Finanzamt.</p>
+        </details>
+      </section>
+      <section class="wrap sources">
+        <h2>Quellen</h2>
+        <ul>
+          <li><a href="https://www.bundesfinanzministerium.de/Content/DE/FAQ/e-rechnung.html">BMF-FAQ zur E-Rechnung, Stand 30.11.2026</a></li>
+          <li><a href="https://www.gesetze-im-internet.de/ustg_1980/__14.html">§ 14 UStG – Ausstellung von Rechnungen</a></li>
+          <li><a href="https://www.gesetze-im-internet.de/ustg_1980/__27.html">§ 27 Abs. 38 UStG – Übergangsregeln</a></li>
+          <li><a href="https://www.gesetze-im-internet.de/ustdv_1980/__33.html">§ 33 UStDV – Kleinbetragsrechnungen</a></li>
+          <li><a href="https://www.gesetze-im-internet.de/ustdv_1980/__34a.html">§ 34a UStDV – Rechnungen von Kleinunternehmern</a></li>
+        </ul>
+      </section>
+    </main>
+    <footer class="site-footer">
+      <div class="wrap footer-inner">
+        <div class="footer-links">
+          <a href="/impressum/">Impressum</a>
+          <a href="/datenschutz/">Datenschutz</a>
+          <a href="/haftungsausschluss/">Haftungsausschluss</a>
+        </div>
+      </div>
+    </footer>
+    <script type="module" src="/src/erechnung.ts"></script>
+  </body>
+</html>

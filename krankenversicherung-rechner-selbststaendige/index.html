@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="de">
+  <head>
+    <meta name="google-site-verification" content="BcVikTnRV4w9QplpKWFLDunkY5orfUlROKTrLyYwkoc" />
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Krankenversicherungs-Rechner für Selbstständige 2027</title>
+    <meta
+      name="description"
+      content="Berechne den freiwilligen GKV- und Pflegeversicherungsbeitrag 2027 für Selbstständige: Mindestbemessung 1.376,67 €, Grenze 6.375 €, Krankengeld und Kinder."
+    />
+    <link rel="canonical" href="https://freelancer-rechner.github.io/krankenversicherung-rechner-selbststaendige/" />
+    <meta name="robots" content="index,follow" />
+    <meta property="og:url" content="https://freelancer-rechner.github.io/krankenversicherung-rechner-selbststaendige/" />
+    <meta property="og:title" content="Krankenversicherungs-Rechner für Selbstständige 2027" />
+    <meta property="og:image" content="/og.jpg" />
+    <meta property="og:image:type" content="image/jpeg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="wrap header-inner">
+        <a class="brand" href="/"><span class="brand-mark">F</span> Freelancer-Rechner 2027</a>
+        <nav class="nav" aria-label="Hauptnavigation">
+          <a href="/freelancer-stundensatz-rechner/">Stundensatz</a>
+          <a href="/netto-rechner-selbststaendige/">Netto</a>
+          <a href="/tagessatz-rechner/">Tagessatz</a>
+          <a href="/kleinunternehmer-grenze-rechner/">Kleinunternehmer</a>
+          <a href="/krankenversicherung-rechner-selbststaendige/">Krankenversicherung</a>
+          <a href="/e-rechnung-pflicht-check/">E-Rechnung</a>
+        </nav>
+      </div>
+    </header>
+    <main>
+      <section class="wrap hero">
+        <p class="kicker">Freiwillige GKV · Werte 2027</p>
+        <h1>Krankenversicherungs-Rechner für Selbstständige 2027</h1>
+        <p class="lead">
+          Schätze den monatlichen und jährlichen Beitrag zur gesetzlichen Krankenversicherung und zur
+          Pflegeversicherung. Der Rechner zeigt, ob die Mindestbemessung oder die Beitragsbemessungsgrenze greift.
+        </p>
+      </section>
+      <section class="wrap">
+        <div class="layout">
+          <form class="card" id="kv-form" novalidate>
+            <div class="field">
+              <label for="year">Jahr</label>
+              <select id="year" data-kv>
+                <option value="2027">2027</option>
+                <option value="2026">2026</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="gewinn">Gewinn bzw. beitragspflichtige Einnahmen pro Monat (€)</label>
+              <input id="gewinn" type="number" min="0" step="50" value="3000" data-kv />
+              <p class="hint">Vereinfachung: nur dieser Monatsbetrag. Weitere Einkünfte zählen bei der Kasse mit.</p>
+            </div>
+            <label class="check field">
+              <input id="kg" type="checkbox" checked data-kv />
+              Mit Krankengeldanspruch (allgemeiner Beitragssatz 14,6 %)
+            </label>
+            <div class="field">
+              <label for="zusatz">Zusatzbeitrag der Krankenkasse (%)</label>
+              <input id="zusatz" type="number" min="0" max="5" step="0.1" value="2.9" data-kv />
+              <p class="hint">Voreinstellung: durchschnittlicher Zusatzbeitrag 2027 von 2,9 %. Deine Kasse kann abweichen.</p>
+            </div>
+            <div class="field">
+              <label for="kinder">Kinder</label>
+              <select id="kinder" data-kv>
+                <option value="0">keine / kinderlos</option>
+                <option value="1" selected>1</option>
+                <option value="2">2</option>
+                <option value="3">3</option>
+                <option value="4">4</option>
+                <option value="5">5 oder mehr</option>
+              </select>
+            </div>
+            <label class="check field">
+              <input id="u23" type="checkbox" data-kv />
+              Alter unter 23 (kein Kinderlosenzuschlag)
+            </label>
+          </form>
+          <aside class="card result-card" aria-live="polite">
+            <div id="kv-result"></div>
+          </aside>
+        </div>
+      </section>
+      <section class="wrap explain">
+        <h2>Wie der Beitrag 2027 zustande kommt</h2>
+        <p>
+          Hauptberuflich Selbstständige sind in der GKV meist freiwillig versichert und tragen den Beitrag allein.
+          Bemessen wird nach der wirtschaftlichen Leistungsfähigkeit, mindestens aber nach dem 90. Teil der
+          monatlichen Bezugsgröße je Kalendertag (§ 240 Abs. 4 SGB V). 2027 beträgt die Bezugsgröße 4.130 €,
+          die monatliche Mindestbemessung damit 1.376,67 €. Nach oben gilt die Beitragsbemessungsgrenze von
+          6.375 € im Monat.
+        </p>
+        <p>
+          Mit Krankengeld gilt der allgemeine Beitragssatz von 14,6 % (§ 241 SGB V), ohne Krankengeld der
+          ermäßigte Satz von 14,0 % (§ 243 SGB V). Dazu kommt der Zusatzbeitrag deiner Kasse. Das BMG hat den
+          durchschnittlichen Zusatzbeitrag für 2027 auf 2,9 % festgelegt. Die Pflegeversicherung beträgt 3,6 %.
+          Kinderlose ab 23 zahlen 2027 zusätzlich 0,9 Prozentpunkte. Ab dem zweiten Kind unter 25 Jahren sinkt
+          der Satz um je 0,25 Prozentpunkte bis zum fünften Kind.
+        </p>
+        <h2>Rechenbeispiel</h2>
+        <p>
+          Bei 3.000 € Monatsgewinn, Krankengeld, 2,9 % Zusatzbeitrag und einem Kind liegt die Bemessung bei
+          3.000 €. Die Krankenversicherung kostet 525,00 €, die Pflegeversicherung 108,00 €, zusammen 633,00 €
+          im Monat und 7.596,00 € im Jahr. Weder Mindestbemessung noch Beitragsbemessungsgrenze greifen.
+        </p>
+        <p>
+          Bei 800 € Monatsgewinn greift die Mindestbemessung von 1.376,67 €. Mit denselben Annahmen sind das
+          240,92 € Krankenversicherung und 49,56 € Pflegeversicherung, zusammen 290,48 € im Monat.
+        </p>
+        <p>Private Krankenversicherung wird hier nicht geschätzt. Dafür gibt es keinen einheitlichen gesetzlichen Beitrag.</p>
+      </section>
+      <section class="wrap faq">
+        <h2>Häufige Fragen</h2>
+        <details>
+          <summary>Warum zahle ich auch bei wenig Gewinn einen Mindestbeitrag?</summary>
+          <p>Weil § 240 Abs. 4 SGB V für freiwillige Mitglieder eine Mindestbemessung vorsieht. 2027 sind das 1.376,67 € im Monat.</p>
+        </details>
+        <details>
+          <summary>Was ändert sich beim Kinderlosenzuschlag 2027?</summary>
+          <p>Der Zuschlag steigt zum 1. Januar 2027 von 0,6 auf 0,9 Prozentpunkte. Zusammen mit 3,6 % sind das 4,5 % Pflegeversicherung.</p>
+        </details>
+        <details>
+          <summary>Muss ich den durchschnittlichen Zusatzbeitrag zahlen?</summary>
+          <p>Nein. 2,9 % ist der vom BMG festgelegte Durchschnitt. Maßgeblich ist der Satz deiner Krankenkasse.</p>
+        </details>
+        <details>
+          <summary>Ist das Ergebnis verbindlich?</summary>
+          <p>Nein. Die Krankenkasse setzt den Beitrag fest, oft vorläufig nach dem Steuerbescheid. Das ist keine Sozialversicherungsberatung.</p>
+        </details>
+      </section>
+      <section class="wrap sources">
+        <h2>Quellen</h2>
+        <ul>
+          <li><a href="https://www.recht.bund.de/bgbl/1/2026/387/VO.html">Sozialversicherungsrechengrößen-Verordnung 2027, BGBl. 2026 I Nr. 387</a></li>
+          <li><a href="https://www.bmas.de/DE/Service/Gesetze-und-Gesetzesvorhaben/sozialversicherungs-rechengroessenverordnung-2027.html">BMAS: Rechengrößen 2027</a></li>
+          <li><a href="https://www.gesetze-im-internet.de/sgb_5/__240.html">§ 240 SGB V – beitragspflichtige Einnahmen freiwilliger Mitglieder</a></li>
+          <li><a href="https://www.gesetze-im-internet.de/sgb_5/__241.html">§ 241 SGB V – allgemeiner Beitragssatz 14,6 %</a></li>
+          <li><a href="https://www.gesetze-im-internet.de/sgb_5/__243.html">§ 243 SGB V – ermäßigter Beitragssatz 14,0 %</a></li>
+          <li><a href="https://www.bundesgesundheitsministerium.de/presse/pressemitteilungen/zusatzbeitragssatz-gkv-2027-festgelegt">BMG: durchschnittlicher Zusatzbeitrag 2027</a></li>
+          <li><a href="https://www.bundesgesundheitsministerium.de/ministerium/meldungen/das-aendert-sich-2027-bei-der-pflege">BMG: Pflege 2027, Kinderlosenzuschlag 0,9 %</a></li>
+          <li><a href="https://www.recht.bund.de/bgbl/1/2026/438/VO.html">Pflegeneuordnungsgesetz, BGBl. 2026 I Nr. 438</a></li>
+          <li><a href="https://www.gkv-spitzenverband.de/media/dokumente/krankenversicherung/grundprinzipien/finanzierung/beitragsbemessung/2025-01-01-einheitliche-grundsaetze-zur-beitragsbemessung-freiwilliger-mitglieder-stand-01-01-2025.pdf">GKV-Spitzenverband: Beitragsverfahrensgrundsätze Selbstzahler</a></li>
+        </ul>
+      </section>
+    </main>
+    <footer class="site-footer">
+      <div class="wrap footer-inner">
+        <div class="footer-links">
+          <a href="/impressum/">Impressum</a>
+          <a href="/datenschutz/">Datenschutz</a>
+          <a href="/haftungsausschluss/">Haftungsausschluss</a>
+        </div>
+      </div>
+    </footer>
+    <script type="module" src="/src/kv.ts"></script>
+  </body>
+</html>

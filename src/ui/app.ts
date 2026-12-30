@@ -17,7 +17,12 @@ import {
   formatNumber,
   formatRate,
 } from "./format";
-import { modeFromPath, readInputFromUrl, writeInputToUrl } from "./url";
+import {
+  migratedLocation,
+  modeFromPath,
+  readInputFromLocation,
+  writeInputToUrl,
+} from "./url";
 
 type Provider = (typeof affiliates.providers)[number];
 
@@ -25,7 +30,20 @@ const PAGE_MODE: Mode =
   modeFromPath(window.location.pathname) ??
   ((document.body.dataset.mode as Mode | undefined) || "stundensatz");
 
-let state = readInputFromUrl(window.location.search, PAGE_MODE);
+const migrated = migratedLocation(
+  window.location.pathname,
+  window.location.search,
+  window.location.hash,
+);
+if (migrated) {
+  window.history.replaceState(null, "", migrated);
+}
+
+let state = readInputFromLocation(
+  window.location.search,
+  window.location.hash,
+  PAGE_MODE,
+);
 
 function $(id: string): HTMLElement {
   const el = document.getElementById(id);
@@ -399,8 +417,8 @@ function bindResultActions(
 function calculate(): void {
   state = readForm();
   updateVisibility(state);
-  const query = writeInputToUrl(state);
-  window.history.replaceState(null, "", `${window.location.pathname}${query}`);
+  const hash = writeInputToUrl(state);
+  window.history.replaceState(null, "", `${window.location.pathname}${hash}`);
 
   if (state.mode === "kleinunternehmer") {
     renderKuResult(state);

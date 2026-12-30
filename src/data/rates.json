@@ -1,6 +1,6 @@
 {
-  "stand": "2026-12-26",
-  "standLabel": "26.12.2026",
+  "stand": "2026-12-30",
+  "standLabel": "30.12.2026",
   "disclaimerYearNote2027": "Einkommensteuertarif: Der Tarif 2026 gilt ab Januar 2027 vorerst weiter, weil die Steuerreform 2027 noch nicht beschlossen ist.",
   "incomeTax": {
     "source": "https://www.gesetze-im-internet.de/estg/__32a.html",
@@ -124,8 +124,16 @@
       "url": "https://www.gesetze-im-internet.de/gewstg/__11.html"
     },
     {
-      "label": "SV-Rechengrößen 2027 (TK, 18.12.2026)",
-      "url": "https://www.tk.de/"
+      "label": "Sozialversicherungsrechengrößen-Verordnung 2027",
+      "url": "https://www.recht.bund.de/bgbl/1/2026/387/VO.html"
+    },
+    {
+      "label": "BMG: durchschnittlicher Zusatzbeitrag 2027",
+      "url": "https://www.bundesgesundheitsministerium.de/presse/pressemitteilungen/zusatzbeitragssatz-gkv-2027-festgelegt"
+    },
+    {
+      "label": "BMG: Pflegeversicherung 2027",
+      "url": "https://www.bundesgesundheitsministerium.de/ministerium/meldungen/das-aendert-sich-2027-bei-der-pflege"
     }
   ]
 }
